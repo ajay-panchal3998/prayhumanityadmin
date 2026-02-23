@@ -1,0 +1,371 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Light theme (default) */
+:root {
+    /* main */
+    /* --primary: #3090bc; */
+    --primary: #4e6aff;
+
+    --shade: #fff;
+    --text: #000;
+
+    /* Base colors */
+    --logoText: #2e4765;
+    --bgMain: #fff;
+    --bgContainer: #EFF1F7;
+    --bgHeader: #fff;
+
+    /* Sidebar colors */
+    /* --sidebarActive: #3090bc; */
+    --sidebarActive: #4e6aff;
+    --sidebarInactive: #707278;
+
+    /* Table colors */
+    --bgTable: #fff;
+    --tableText: #6f6f6f;
+    --tableBorder: #dadada;
+
+    /* Component-specific colors */
+    --bgSearch: #F5F7FD;
+    --downloadbtn: #525252;
+    --bgProfModel: #2e4765;
+    --textColor: #000;
+    --chartText: #000;
+
+    /* Profile colors */
+    --divShade: #cbcbcb;
+    --profileInfoText: #878787;
+
+    /* Card colors */
+    --cardImgBg: #F5FDFF;
+    --cardIdShade: #F0F9FF;
+    --carddivShade: #e2e2e2;
+
+    /* Admin colors */
+    --adminPopBg: #e2edf0e3;
+
+    /* Modal colors */
+    --modaleShade: #ffffffa3;
+    --modeleBg: #ffffff;
+    /* initials */
+    --textInitial: #e4edff;
+
+    /* tabs */
+    --tabsInactiveHover: #EDF2F7;
+
+    /* ngo profile colors */
+    --bgShade: #fff;
+    --ngoBorder: #e5e7eb;
+    --ngoHeading: #1f2937;
+    --ngoBgDocu: #F9FAFB;
+    --ngoPara: #374151;
+    --ngoParaHead: #6b7280;
+    --ngoBoxesBg: #EFF6FF;
+    --ngoBoxestext: #2563eb;
+
+    /* ngo profile colors */
+    --bguser: #ffffff;
+    --bginputuser: #F9FAFB;
+    --useracctext: #6B7280;
+    --userbgblue50: #EFF6FF;
+    --userbggree50: #F0FDF4;
+    --userbgblue100: #DBEAFE;
+    --userbggree100: #DCFCE7;
+}
+
+/* Dark theme */
+[dark-theme="dark"] {
+    /* --primary: #3090bc; */
+    --primary: #4e6aff;
+    --shade: #312f2f;
+    --text: #e7e7e7;
+
+    /* Add all other dark theme colors here */
+    --logoText: #fff;
+    --bgMain: #0d0d0d;
+    --bgContainer: #1d1b1b;
+    --bgHeader: #141414;
+
+    /* Sidebar colors */
+    --sidebarActive: #4e6aff;
+    --sidebarInactive: #a5adc6;
+
+    /* Table colors */
+    --tableText: #c8c8c8;
+    --tableBorder: #474747;
+
+    /* Component-specific colors */
+    --bgSearch: #404040;
+    --downloadbtn: #ffffff;
+    --bgProfModel: #3c4147;
+    --textColor: #e7e7e7;
+    --chartText: #fff;
+
+    /* Profile colors */
+    --divShade: #848484;
+    --profileInfoText: #bcbcbc;
+
+    /* Card colors */
+    --cardImgBg: #cdf5ff0a;
+    --cardIdShade: #51505052;
+    --carddivShade: #3f3f3f;
+
+    /* Admin colors */
+    --adminPopBg: #3f3f3f;
+
+    /* Modal colors */
+    --modaleShade: #222222bf;
+    --modeleBg: #303030;
+    /* initials */
+    --textInitial: #e4edff;
+
+    /* tabs */
+    --tabsInactiveHover: #181a1c80;
+
+    /* ngo profile colors */
+    --bgShade: #1D1B1B;
+    --ngoBorder: #424242;
+    --ngoHeading: #d4d4d4;
+    --ngoBgDocu: #3d3d3d;
+    --ngoPara: #bbbbbb;
+    --ngoParaHead: #8e8e8e;
+    --ngoBoxesBg: #2b2b2b;
+    --ngoBoxestext: #d8d8d8;
+
+    /* user profile colors */
+    --bguser: #323232;
+    --bginputuser: #494949;
+    --useracctext: #ffffff;
+    --userbgblue50: #222e3d;
+    --userbggree50: #272927;
+    --userbgblue100: #152334;
+    --userbggree100: #122012;
+}
+
+.loader {
+    font-size: 10px;
+    width: 1em;
+    height: 1em;
+    border-radius: 50%;
+    position: relative;
+    text-indent: -9999em;
+    animation: mulShdSpin 1.1s infinite ease;
+    transform: translateZ(0);
+}
+
+@keyframes mulShdSpin {
+
+    0%,
+    100% {
+        box-shadow: 0em -2.6em 0em 0em #ffffff, 1.8em -1.8em 0 0em rgba(255, 255, 255, 0.2), 2.5em 0em 0 0em rgba(255, 255, 255, 0.2), 1.75em 1.75em 0 0em rgba(255, 255, 255, 0.2), 0em 2.5em 0 0em rgba(255, 255, 255, 0.2), -1.8em 1.8em 0 0em rgba(255, 255, 255, 0.2), -2.6em 0em 0 0em rgba(255, 255, 255, 0.5), -1.8em -1.8em 0 0em rgba(255, 255, 255, 0.7);
+    }
+
+    12.5% {
+        box-shadow: 0em -2.6em 0em 0em rgba(255, 255, 255, 0.7), 1.8em -1.8em 0 0em #ffffff, 2.5em 0em 0 0em rgba(255, 255, 255, 0.2), 1.75em 1.75em 0 0em rgba(255, 255, 255, 0.2), 0em 2.5em 0 0em rgba(255, 255, 255, 0.2), -1.8em 1.8em 0 0em rgba(255, 255, 255, 0.2), -2.6em 0em 0 0em rgba(255, 255, 255, 0.2), -1.8em -1.8em 0 0em rgba(255, 255, 255, 0.5);
+    }
+
+    25% {
+        box-shadow: 0em -2.6em 0em 0em rgba(255, 255, 255, 0.5), 1.8em -1.8em 0 0em rgba(255, 255, 255, 0.7), 2.5em 0em 0 0em #ffffff, 1.75em 1.75em 0 0em rgba(255, 255, 255, 0.2), 0em 2.5em 0 0em rgba(255, 255, 255, 0.2), -1.8em 1.8em 0 0em rgba(255, 255, 255, 0.2), -2.6em 0em 0 0em rgba(255, 255, 255, 0.2), -1.8em -1.8em 0 0em rgba(255, 255, 255, 0.2);
+    }
+
+    37.5% {
+        box-shadow: 0em -2.6em 0em 0em rgba(255, 255, 255, 0.2), 1.8em -1.8em 0 0em rgba(255, 255, 255, 0.5), 2.5em 0em 0 0em rgba(255, 255, 255, 0.7), 1.75em 1.75em 0 0em #ffffff, 0em 2.5em 0 0em rgba(255, 255, 255, 0.2), -1.8em 1.8em 0 0em rgba(255, 255, 255, 0.2), -2.6em 0em 0 0em rgba(255, 255, 255, 0.2), -1.8em -1.8em 0 0em rgba(255, 255, 255, 0.2);
+    }
+
+    50% {
+        box-shadow: 0em -2.6em 0em 0em rgba(255, 255, 255, 0.2), 1.8em -1.8em 0 0em rgba(255, 255, 255, 0.2), 2.5em 0em 0 0em rgba(255, 255, 255, 0.5), 1.75em 1.75em 0 0em rgba(255, 255, 255, 0.7), 0em 2.5em 0 0em #ffffff, -1.8em 1.8em 0 0em rgba(255, 255, 255, 0.2), -2.6em 0em 0 0em rgba(255, 255, 255, 0.2), -1.8em -1.8em 0 0em rgba(255, 255, 255, 0.2);
+    }
+
+    62.5% {
+        box-shadow: 0em -2.6em 0em 0em rgba(255, 255, 255, 0.2), 1.8em -1.8em 0 0em rgba(255, 255, 255, 0.2), 2.5em 0em 0 0em rgba(255, 255, 255, 0.2), 1.75em 1.75em 0 0em rgba(255, 255, 255, 0.5), 0em 2.5em 0 0em rgba(255, 255, 255, 0.7), -1.8em 1.8em 0 0em #ffffff, -2.6em 0em 0 0em rgba(255, 255, 255, 0.2), -1.8em -1.8em 0 0em rgba(255, 255, 255, 0.2);
+    }
+
+    75% {
+        box-shadow: 0em -2.6em 0em 0em rgba(255, 255, 255, 0.2), 1.8em -1.8em 0 0em rgba(255, 255, 255, 0.2), 2.5em 0em 0 0em rgba(255, 255, 255, 0.2), 1.75em 1.75em 0 0em rgba(255, 255, 255, 0.2), 0em 2.5em 0 0em rgba(255, 255, 255, 0.5), -1.8em 1.8em 0 0em rgba(255, 255, 255, 0.7), -2.6em 0em 0 0em #ffffff, -1.8em -1.8em 0 0em rgba(255, 255, 255, 0.2);
+    }
+
+    87.5% {
+        box-shadow: 0em -2.6em 0em 0em rgba(255, 255, 255, 0.2), 1.8em -1.8em 0 0em rgba(255, 255, 255, 0.2), 2.5em 0em 0 0em rgba(255, 255, 255, 0.2), 1.75em 1.75em 0 0em rgba(255, 255, 255, 0.2), 0em 2.5em 0 0em rgba(255, 255, 255, 0.2), -1.8em 1.8em 0 0em rgba(255, 255, 255, 0.5), -2.6em 0em 0 0em rgba(255, 255, 255, 0.7), -1.8em -1.8em 0 0em #ffffff;
+    }
+}
+
+
+
+
+
+
+/* loader*/
+.loader {
+    --dim: 3.2rem;
+    width: var(--dim);
+    height: var(--dim);
+    position: relative;
+    animation: spin988 2s linear infinite;
+}
+
+.loader .circle {
+    /* --color: #333; */
+    --color: #315987;
+    --dim: 1.3rem;
+    width: var(--dim);
+    height: var(--dim);
+    background-color: var(--color);
+    border-radius: 50%;
+    position: absolute;
+}
+
+.loader .circle:nth-child(1) {
+    top: 0;
+    left: 0;
+}
+
+.loader .circle:nth-child(2) {
+    top: 0;
+    right: 0;
+}
+
+.loader .circle:nth-child(3) {
+    bottom: 0;
+    left: 0;
+}
+
+.loader .circle:nth-child(4) {
+    bottom: 0;
+    right: 0;
+}
+
+@keyframes spin988 {
+    0% {
+        transform: scale(1) rotate(0);
+    }
+
+    20%,
+    25% {
+        transform: scale(1.3) rotate(90deg);
+    }
+
+    45%,
+    50% {
+        transform: scale(1) rotate(180deg);
+    }
+
+    70%,
+    75% {
+        transform: scale(1.3) rotate(270deg);
+    }
+
+    95%,
+    100% {
+        transform: scale(1) rotate(360deg);
+    }
+}
+
+
+
+
+
+/* From Uiverse.io by AbanoubMagdy1 */
+.toggle {
+    --circle-dim: 1.4em;
+    font-size: 17px;
+    position: relative;
+    display: inline-block;
+    width: 3.1em;
+    height: 1.6em;
+}
+
+/* Hide default HTML checkbox */
+.toggle input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+/* The sliders */
+.sliders {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #f5aeae;
+    transition: .4s;
+    border-radius: 30px;
+}
+
+.sliders-card {
+    position: absolute;
+    content: "";
+    height: var(--circle-dim);
+    width: var(--circle-dim);
+    border-radius: 20px;
+    left: 0.1em;
+    bottom: 0.1em;
+    transition: .4s;
+    pointer-events: none;
+}
+
+.sliders-card-face {
+    position: absolute;
+    inset: 0;
+    backface-visibility: hidden;
+    perspective: 1000px;
+    border-radius: 50%;
+    transition: .4s transform;
+}
+
+.sliders-card-front {
+    background-color: #DC3535;
+}
+
+.sliders-card-back {
+    background-color: #379237;
+    transform: rotateY(180deg);
+}
+
+input:checked~.sliders-card .sliders-card-back {
+    transform: rotateY(0);
+}
+
+input:checked~.sliders-card .sliders-card-front {
+    transform: rotateY(-180deg);
+}
+
+input:checked~.sliders-card {
+    transform: translateX(1.5em);
+}
+
+input:checked~.sliders {
+    background-color: #9ed99c;
+}
+
+
+
+.custom-image-no-padding {
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 1 / 1;
+    padding: 0 !important;
+    object-fit: contain;
+}
+
+.swal2-image {
+    padding: 0 !important;
+}
+
+.swal2-html-container,
+.swal2-content {
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.swal2-popup {
+    padding: 0 !important;
+}
+
+.disable-clicks {
+    pointer-events: none;
+}

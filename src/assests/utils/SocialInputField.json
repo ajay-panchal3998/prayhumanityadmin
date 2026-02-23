@@ -1,0 +1,58 @@
+[
+    {
+        "title": "Money (in amount)",
+        "name": "money",
+        "placeholder": "Enter money amount limit",
+        "iconName": "FaMoneyBillAlt",
+        "iconLib": "Font Awesome 5"
+    },
+    {
+        "title": "Charity (in amount)",
+        "name": "charity",
+        "placeholder": "Enter Charity amount limit",
+        "iconName": "FaHandHoldingHeart",
+        "iconLib": "Font Awesome 5"
+    },
+    {
+        "title": "Food (in quantity)",
+        "name": "food",
+        "placeholder": "Enter food quantity limit",
+        "iconName": "FaUtensils",
+        "iconLib": "Font Awesome 5"
+    },
+    {
+        "title": "Blood (in unit)",
+        "name": "blood",
+        "placeholder": "Enter blood unit quanity limit",
+        "iconName": "FaTint",
+        "iconLib": "Font Awesome 5"
+    },
+    {
+        "title": "Cloth (in quantity)",
+        "name": "cloth",
+        "placeholder": "Enter cloth quantity limit",
+        "iconName": "FaTshirt",
+        "iconLib": "Font Awesome 5"
+    },
+    {
+        "title": "Books (in quantity)",
+        "name": "books",
+        "placeholder": "Enter books quantity limit",
+        "iconName": "FaBook",
+        "iconLib": "Font Awesome 5"
+    },
+    {
+        "title": "Toys (in quantity)",
+        "name": "toys",
+        "placeholder": "Enter toys quantity limit",
+        "iconName": "MdToys",
+        "iconLib": "MaterialIcons"
+    },
+    {
+        "title": "Gift (in quantity)",
+        "name": "gift",
+        "placeholder": "Enter gift quantity limit",
+        "iconName": "FaGift",
+        "iconLib": "Font Awesome 5"
+    }
+]
